@@ -1,0 +1,33 @@
+.milestoneContainer {
+    background-color: rgb(70, 72, 82);
+    border-radius: 8px;
+    padding: 20px;
+    margin: 15px 0;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    text-align: left;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: transform 0.2s ease;
+}
+
+.milestoneContainer:hover {
+    transform: translateY(-2px);
+}
+
+.milestoneContainer h3 {
+    margin-top: 0;
+    color: #fff;
+    font-size: 1.2rem;
+}
+
+.milestoneContainer p {
+    color: #ddd;
+    line-height: 1.5;
+}
+
+.milestoneContainer span {
+    display: block;
+    margin-top: 10px;
+    font-size: 0.9rem;
+    color: #aaa;
+    font-style: italic;
+}
