@@ -6,6 +6,23 @@
         "description": "Turning my thinking about problems and my dreams with art and code into reality, one line at a time.",
         "avatar_url": "https://avatars.githubusercontent.com/u/117213077"
     },
+    "socials": [
+        {
+            "platform": "GitHub",
+            "url": "https://github.com/pheineke",
+            "icon": "github"
+        },
+        {
+            "platform": "LinkedIn",
+            "url": "https://linkedin.com/in/pbh-info/",
+            "icon": "linkedin"
+        },
+        {
+            "platform": "Email",
+            "url": "mailto:contact@pheineke.com",
+            "icon": "email"
+        }
+    ],
     "roadmap": [
         {
             "date": "Present",

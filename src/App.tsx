@@ -4,6 +4,7 @@ import './App.css'
 import Home from './components/Home.tsx'
 import Timeline from './components/Timeline.tsx'
 import Projects from './components/Projects.tsx'
+import Contact from './components/Contact.tsx'
 
 function Header() {
   return (
@@ -14,6 +15,7 @@ function Header() {
         </Link>
         <Link to='/timeline'>Timeline</Link>
         <Link to='/projects'>Projects</Link>
+        <Link to='/contact'>Contact</Link>
       </nav>
     </header>
   )
@@ -29,6 +31,7 @@ function App() {
           <Route path="/" element={<Home />} />
           <Route path="/timeline" element={<Timeline />} />
           <Route path="/projects" element={<Projects />} />
+          <Route path="/contact" element={<Contact />} />
         </Routes>
       </div>
     </Router>
