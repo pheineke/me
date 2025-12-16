@@ -1,0 +1,26 @@
+{
+    "profile": {
+        "headline": "Hi",
+        "name": "Peter Heineke",
+        "role": "Student at RPTU Kaiserslautern",
+        "description": "Turning my thinking about problems and my dreams with art and code into reality, one line at a time.",
+        "avatar_url": "https://avatars.githubusercontent.com/u/117213077"
+    },
+    "roadmap": [
+        {
+            "date": "Present",
+            "title": "Bachelor's Degree in Computer Science",
+            "description": "Currently pursuing a bachelor's degree in Computer Science. My primary interests lie in Scientific Computing and Visualization, as well as tackling challenges within Rendering Pipelines and Design.",
+            "tags": ["education", "current", "computer-science"],
+            "type": "milestone",
+            "importance": "high"
+        },
+        {
+            "date": "2025-06-20",
+            "title": "Graduated with Abitur",
+            "description": "Completed my Abitur at Humboldt-Gymnasium Ulm",
+            "tags": ["education", "achievement"],
+            "type": "milestone"
+        }
+    ]
+}

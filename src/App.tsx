@@ -3,6 +3,7 @@ import './App.css'
 
 import Home from './components/Home.tsx'
 import Timeline from './components/Timeline.tsx'
+import Projects from './components/Projects.tsx'
 
 function Header() {
   return (
@@ -12,6 +13,7 @@ function Header() {
           <img src="https://plus.unsplash.com/premium_photo-1689609950112-d66095626efb?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Logo" />
         </Link>
         <Link to='/timeline'>Timeline</Link>
+        <Link to='/projects'>Projects</Link>
       </nav>
     </header>
   )
@@ -26,6 +28,7 @@ function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/timeline" element={<Timeline />} />
+          <Route path="/projects" element={<Projects />} />
         </Routes>
       </div>
     </Router>

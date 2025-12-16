@@ -1,4 +1,4 @@
-import roadmapData from '../assets/roadmap.json';
+import informationData from '../assets/information.json';
 import './RoadmapsHighlight.css';
 
 interface MilestoneProps {
@@ -22,7 +22,7 @@ function RoadmapsHighlight() {
         <div id="roadmapsHighlightContainer">
             <h2>Updates</h2>
             <div>
-                {roadmapData
+                {informationData.roadmap
                     .sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime())
                     .slice(0, 1)
                     .map((item, index) => (

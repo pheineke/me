@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, useMemo } from 'react';
-import roadmapData from '../assets/roadmap.json';
+import informationData from '../assets/information.json';
 import './Timeline.css';
 
 interface TimelineItemProps {
@@ -33,7 +33,7 @@ function TimelineItem({ date, title, description, tags, index, dotRef }: Timelin
 
 function Timeline() {
     // Sort by date descending (newest first) so scrolling down reveals past events
-    const sortedData = useMemo(() => [...roadmapData].sort((a, b) => 
+    const sortedData = useMemo(() => [...informationData.roadmap].sort((a, b) => 
         new Date(b.date).getTime() - new Date(a.date).getTime()
     ), []);
 
