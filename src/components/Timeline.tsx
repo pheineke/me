@@ -121,8 +121,8 @@ function Timeline() {
                 <path d={pathD} stroke="url(#ropeGradient)" strokeWidth="4" fill="none" strokeLinecap="round" />
                 <defs>
                     <linearGradient id="ropeGradient" x1="0%" y1="0%" x2="0%" y2="100%">
-                        <stop offset="0%" stopColor="#646cff" />
-                        <stop offset="100%" stopColor="#9664ff" />
+                        <stop offset="0%" stopColor="#38bdf8" />
+                        <stop offset="100%" stopColor="#818cf8" />
                     </linearGradient>
                 </defs>
             </svg>
